@@ -1,0 +1,18 @@
+uptime_window_hours: 24
+request_timeout_seconds: 10
+database_path: "healthchecks.db"
+reports_dir: "reports"
+daily_report_time: "00:05"
+
+endpoints:
+  - name: "HTTPBin GET"
+    url: "https://httpbin.org/get"
+    method: GET
+    expected_status: 200
+    check_interval: 60
+
+  - name: "HTTPBin 500"
+    url: "https://httpbin.org/status/500"
+    method: GET
+    expected_status: 200
+    check_interval: 60

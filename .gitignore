@@ -1,0 +1,9 @@
+.venv/
+api-health-checker/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+healthchecks.db
+reports/
